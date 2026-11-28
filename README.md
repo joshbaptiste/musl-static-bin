@@ -12,6 +12,8 @@ Drop-in tools for minimal containers (no libc/deps needed at runtime).
 | `delta` (`git-delta`) | 0.18 | 6.9M | diff pager |
 | `dust` | 1.2 (`du-dust`) | 2.9M | du alternative |
 | `fd` (`fd-find`) | 10.2 | 4.1M | find alternative |
+| `hping3` | 3.0.0-alpha-1 | 469K | packet crafter; no TCL; stub `net/bpf.h`, `-fcommon` for gcc14 |
+| `iperf3` | 3.19.1 | 3.8M | throughput tester; `make LDFLAGS="-all-static"` (plain `-static` leaves musl loader) |
 | `jless` | 0.9.0 | 3.0M | JSON pager; static X libs via link-group + hidden `.so`s |
 | `lsd` | 1.2 | 3.6M | ls alternative |
 | `mdcat` | 2.20 | 38M | markdown renderer (pulls full `pulldown-cmark` + syntax set) |
